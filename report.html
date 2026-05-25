@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Report Issue - Issue Reporter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav-bar">
+    <div class="logo">Issue Reporter</div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="#" id="logoutButton">Logout</a>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <section class="form-card">
+      <h2>Report New Issue</h2>
+      <p>Submit details about the public issue.</p>
+      <form id="reportForm">
+        <label>Issue Title</label>
+        <input type="text" id="title" placeholder="Enter issue title" />
+
+        <label>Issue Type</label>
+        <select id="type">
+          <option value="">Select issue type</option>
+          <option value="Garbage Problem">Garbage Problem</option>
+          <option value="Water Leakage">Water Leakage</option>
+          <option value="Broken Road">Broken Road</option>
+          <option value="Street Light Issue">Street Light Issue</option>
+          <option value="Drainage Complaint">Drainage Complaint</option>
+        </select>
+
+        <label>Location</label>
+        <input type="text" id="location" placeholder="Enter location" />
+
+        <label>Description</label>
+        <textarea id="description" rows="4" placeholder="Describe the issue"></textarea>
+
+        <button type="submit" class="btn">Submit Issue</button>
+      </form>
+      <p id="message" class="form-message"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
